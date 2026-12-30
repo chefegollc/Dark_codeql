@@ -1,12 +1,12 @@
 module aferno
 
-go 1.21
+go 1.22
 
 require github.com/kataras/iris/v12 v12.2.5
 
 require (
 	github.com/Shopify/goreferrer v0.0.0-20220729165902-8cddb4f5de06 // indirect
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/aymerick/douceur v0.2.0 // indirect
 	github.com/fatih/structs v1.1.0 // indirect
 	github.com/golang/snappy v0.0.4 // indirect
