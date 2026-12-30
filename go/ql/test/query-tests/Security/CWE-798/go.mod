@@ -1,6 +1,6 @@
 module main
 
-go 1.18
+go 1.25
 
 require (
 	github.com/appleboy/gin-jwt/v2 v2.8.0
@@ -57,7 +57,7 @@ require (
 	github.com/kataras/pio v0.0.11 // indirect
 	github.com/kataras/sitemap v0.0.6 // indirect
 	github.com/kataras/tunnel v0.0.4 // indirect
-	github.com/klauspost/compress v1.16.0 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/leodido/go-urn v1.2.0 // indirect
 	github.com/lestrrat/go-pdebug v0.0.0-20180220043741-569c97477ae8 // indirect
 	github.com/mailgun/raymond/v2 v2.0.48 // indirect
